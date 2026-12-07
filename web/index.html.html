@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarSniper LK — Deep Multi-Platform Vehicle Deal Intelligence</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #090d16; color: #f1f5f9; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #0f172a; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Top Tactical Bar -->
+  <header class="sticky top-0 z-40 bg-[#0f172a]/95 backdrop-blur border-b border-slate-800 px-4 lg:px-8 py-3">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-lg bg-red-600/20 border border-red-500/40 flex items-center justify-center text-red-500 font-extrabold text-lg">
+          ⌖
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="font-extrabold text-lg tracking-tight text-white">CarSniper <span class="text-red-500">LK</span></h1>
+            <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 font-semibold">Deep Crawler v2.0</span>
+          </div>
+          <p class="text-xs text-slate-400">Multi-Page Aggregator: ikman.lk • Riyasewana • FB Marketplace • Patpat.lk</p>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="flex items-center gap-1 bg-slate-900 p-1 rounded-lg border border-slate-800">
+        <button onclick="switchTab('feed')" id="tab-feed" class="tab-btn px-3 py-1.5 rounded-md text-xs font-semibold bg-slate-800 text-white">Live Deep Feed</button>
+        <button onclick="switchTab('snipe')" id="tab-snipe" class="tab-btn px-3 py-1.5 rounded-md text-xs font-semibold text-slate-400 hover:text-white">Snipe Score Calc</button>
+        <button onclick="switchTab('profit')" id="tab-profit" class="tab-btn px-3 py-1.5 rounded-md text-xs font-semibold text-slate-400 hover:text-white">Flip Profit & ROI</button>
+        <button onclick="switchTab('crm')" id="tab-crm" class="tab-btn px-3 py-1.5 rounded-md text-xs font-semibold text-slate-400 hover:text-white">Flipper CRM</button>
+      </nav>
+
+      <!-- Deep Scan Trigger -->
+      <div class="flex items-center gap-2">
+        <select id="scan-depth" class="bg-slate-900 border border-slate-700 text-xs rounded-lg px-2.5 py-2 text-slate-200 focus:outline-none">
+          <option value="5">Depth: 5 Pages / Site (~450 ads)</option>
+          <option value="10" selected>Depth: 10 Pages / Site (~900 ads)</option>
+          <option value="20">Depth: 20 Pages + Price Splits (~1,800 ads)</option>
+        </select>
+        <button onclick="runDeepScanSimulation()" id="scan-btn" class="bg-red-600 hover:bg-red-500 text-white text-xs font-bold px-3.5 py-2 rounded-lg transition flex items-center gap-1.5 shadow-lg shadow-red-600/20">
+          <span>⚡</span> Run Deep Scan
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Telemetry KPI Strip -->
+  <section class="bg-[#0b1120] border-b border-slate-800/80 px-4 lg:px-8 py-3">
+    <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-5 gap-3 text-xs">
+      <div class="bg-slate-900/70 border border-slate-800 rounded-lg p-2.5">
+        <div class="text-slate-400">Deep Indexed Ads (24h)</div>
+        <div class="text-lg font-bold text-white mono mt-0.5" id="kpi-total">1,284</div>
+      </div>
+      <div class="bg-slate-900/70 border border-slate-800 rounded-lg p-2.5">
+        <div class="text-slate-400">Matching Filtered Deals</div>
+        <div class="text-lg font-bold text-emerald-400 mono mt-0.5" id="kpi-filtered">18</div>
+      </div>
+      <div class="bg-slate-900/70 border border-slate-800 rounded-lg p-2.5">
+        <div class="text-slate-400">Hot Snipes (&ge;10% Below)</div>
+        <div class="text-lg font-bold text-red-400 mono mt-0.5" id="kpi-hot">9</div>
+      </div>
+      <div class="bg-slate-900/70 border border-slate-800 rounded-lg p-2.5">
+        <div class="text-slate-400">Dealers / Brokers Stripped</div>
+        <div class="text-lg font-bold text-amber-400 mono mt-0.5" id="kpi-dealers">412</div>
+      </div>
+      <div class="bg-slate-900/70 border border-slate-800 rounded-lg p-2.5 col-span-2 md:col-span-1">
+        <div class="text-slate-400">Top Equity Spread</div>
+        <div class="text-lg font-bold text-emerald-400 mono mt-0.5" id="kpi-spread">Rs. 1,150,000</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Workspace -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 lg:px-8 py-6">
+
+    <!-- TAB 1: LIVE DEEP FEED -->
+    <div id="view-feed" class="space-y-4">
+      <!-- Deep Search & Filter Bar -->
+      <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 space-y-3">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
+          <div class="md:col-span-4">
+            <label class="text-[11px] text-slate-400 uppercase font-semibold">Deep Keyword / Chassis / Grade Search</label>
+            <input type="text" id="filter-search" oninput="renderFeed()" placeholder="e.g. Stingray, RU3, NKE165, Vezel, Kandy, GP5..." class="w-full mt-1 bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white focus:border-red-500 focus:outline-none" />
+          </div>
+          <div class="md:col-span-2">
+            <label class="text-[11px] text-slate-400 uppercase font-semibold">Platform</label>
+            <select id="filter-source" onchange="renderFeed()" class="w-full mt-1 bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-2 text-xs text-white">
+              <option value="ALL">All 4 Platforms</option>
+              <option value="ikman.lk">ikman.lk</option>
+              <option value="Riyasewana">Riyasewana</option>
+              <option value="FB Marketplace">FB Marketplace</option>
+              <option value="Patpat.lk">Patpat.lk</option>
+            </select>
+          </div>
+          <div class="md:col-span-2">
+            <label class="text-[11px] text-slate-400 uppercase font-semibold">District / Hub</label>
+            <select id="filter-district" onchange="renderFeed()" class="w-full mt-1 bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-2 text-xs text-white">
+              <option value="ALL">All Island</option>
+              <option value="Colombo">Colombo</option>
+              <option value="Kandy">Kandy</option>
+              <option value="Gampaha">Gampaha</option>
+              <option value="Kurunegala">Kurunegala</option>
+              <option value="Galle">Galle</option>
+              <option value="Matale">Matale</option>
+            </select>
+          </div>
+          <div class="md:col-span-2">
+            <label class="text-[11px] text-slate-400 uppercase font-semibold">Max Budget (LKR)</label>
+            <select id="filter-price" onchange="renderFeed()" class="w-full mt-1 bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-2 text-xs text-white">
+              <option value="999999999">Any Price</option>
+              <option value="5000000">Under 5.0M (50 Lakhs)</option>
+              <option value="8000000">Under 8.0M (80 Lakhs)</option>
+              <option value="11000000">Under 11.0M (110 Lakhs)</option>
+              <option value="15000000">Under 15.0M (150 Lakhs)</option>
+            </select>
+          </div>
+          <div class="md:col-span-2">
+            <label class="text-[11px] text-slate-400 uppercase font-semibold">Min Snipe Score</label>
+            <select id="filter-score" onchange="renderFeed()" class="w-full mt-1 bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-2 text-xs text-white">
+              <option value="-50">All Listings</option>
+              <option value="5">5%+ Below Market</option>
+              <option value="10" selected>10%+ Hot Snipes</option>
+              <option value="15">15%+ Deep Steals</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-800/80">
+          <div class="flex flex-wrap items-center gap-4 text-xs">
+            <label class="flex items-center gap-2 cursor-pointer">
+              <input type="checkbox" id="filter-private" checked onchange="renderFeed()" class="rounded bg-slate-950 border-slate-700 text-red-600 focus:ring-0" />
+              <span class="text-slate-300 font-medium">Private Sellers Only (Hide MEMBER / Repeat Phones)</span>
+            </label>
+            <label class="flex items-center gap-2 cursor-pointer">
+              <input type="checkbox" id="filter-exclude-risk" checked onchange="renderFeed()" class="rounded bg-slate-950 border-slate-700 text-red-600 focus:ring-0" />
+              <span class="text-slate-300 font-medium">Exclude "Open Papers / Accident / Finance"</span>
+            </label>
+          </div>
+          <div class="text-xs text-slate-400">
+            Showing <span id="visible-count" class="text-white font-bold">0</span> deep-matched vehicles
+          </div>
+        </div>
+      </div>
+
+      <!-- Deal Cards Grid -->
+      <div id="deals-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+
+      <!-- Pagination Controls -->
+      <div class="flex items-center justify-between bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-xs">
+        <span class="text-slate-400" id="page-info">Page 1 of 1</span>
+        <div class="flex gap-2">
+          <button onclick="changePage(-1)" class="px-3 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200">← Previous Page</button>
+          <button onclick="changePage(1)" class="px-3 py-1.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200">Next Deep Page →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 2: SNIPE SCORE CALCULATOR -->
+    <div id="view-snipe" class="hidden max-w-3xl mx-auto bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-5">
+      <div class="flex items-center justify-between">
+        <div>
+          <h2 class="text-lg font-bold text-white">Snipe Score & Sri Lankan Market Valuation Engine</h2>
+          <p class="text-xs text-slate-400">Compare any asking price against 90-day local market medians</p>
+        </div>
+        <div class="flex gap-1.5">
+          <button onclick="presetSnipe('Wagon R Stingray 2018', 6550000, 7450000)" class="text-[11px] bg-slate-800 hover:bg-slate-700 px-2.5 py-1 rounded">Stingray '18</button>
+          <button onclick="presetSnipe('Honda Vezel Z 2015', 10900000, 12400000)" class="text-[11px] bg-slate-800 hover:bg-slate-700 px-2.5 py-1 rounded">Vezel Z '15</button>
+          <button onclick="presetSnipe('Toyota Axio WxB 2017', 9650000, 10800000)" class="text-[11px] bg-slate-800 hover:bg-slate-700 px-2.5 py-1 rounded">Axio WxB '17</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div>
+          <label class="text-xs text-slate-400">Vehicle Model & Year</label>
+          <input id="calc-model" type="text" value="Wagon R Stingray MH55S 2018" class="w-full mt-1 bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white" />
+        </div>
+        <div>
+          <label class="text-xs text-slate-400">Seller Asking Price (LKR)</label>
+          <input id="calc-ask" type="number" value="6550000" oninput="updateSnipeCalc()" class="w-full mt-1 bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white mono" />
+        </div>
+        <div>
+          <label class="text-xs text-slate-400">90-Day Median Market Value (LKR)</label>
+          <input id="calc-mkt" type="number" value="7450000" oninput="updateSnipeCalc()" class="w-full mt-1 bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white mono" />
+        </div>
+      </div>
+
+      <div class="bg-slate-950 border border-slate-800 rounded-xl p-5 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div>
+          <div class="text-xs text-slate-400 uppercase font-semibold">Calculated Snipe Score</div>
+          <div id="calc-score-display" class="text-4xl font-extrabold text-emerald-400 mono mt-1">+12.1%</div>
+          <div id="calc-verdict" class="text-xs text-emerald-300 mt-1 font-medium">HOT SNIPE — Immediate WhatsApp & Inspection Recommended</div>
+        </div>
+        <div class="text-right">
+          <div class="text-xs text-slate-400">Instant Gross Equity Spread</div>
+          <div id="calc-spread-display" class="text-2xl font-bold text-white mono mt-1">Rs. 900,000</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: FLIP PROFIT & ROI CALCULATOR -->
+    <div id="view-profit" class="hidden max-w-3xl mx-auto bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-5">
+      <h2 class="text-lg font-bold text-white">Flipper Net Profit & ROI Calculator (LKR)</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+        <div>
+          <label class="text-slate-400">Negotiated Purchase Price (LKR)</label>
+          <input id="prof-buy" type="number" value="6400000" oninput="updateProfitCalc()" class="w-full mt-1 bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white mono" />
+        </div>
+        <div>
+          <label class="text-slate-400">Target Resale Price (LKR)</label>
+          <input id="prof-sell" type="number" value="7350000" oninput="updateProfitCalc()" class="w-full mt-1 bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white mono" />
+        </div>
+        <div>
+          <label class="text-slate-400">Mechanical / Hybrid Battery / Tires (LKR)</label>
+          <input id="prof-mech" type="number" value="145000" oninput="updateProfitCalc()" class="w-full mt-1 bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white mono" />
+        </div>
+        <div>
+          <label class="text-slate-400">Cut & Polish / Touch-up / RMV Transfer (LKR)</label>
+          <input id="prof-prep" type="number" value="65000" oninput="updateProfitCalc()" class="w-full mt-1 bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white mono" />
+        </div>
+      </div>
+
+      <div class="grid grid-cols-3 gap-4 bg-slate-950 border border-slate-800 rounded-xl p-4">
+        <div>
+          <div class="text-xs text-slate-400">All-In Cost Basis</div>
+          <div id="prof-cost-out" class="text-lg font-bold text-white mono mt-1">Rs. 6,610,000</div>
+        </div>
+        <div>
+          <div class="text-xs text-slate-400">Net Flip Profit</div>
+          <div id="prof-net-out" class="text-xl font-extrabold text-emerald-400 mono mt-1">Rs. 740,000</div>
+        </div>
+        <div>
+          <div class="text-xs text-slate-400">Cash-on-Cash ROI</div>
+          <div id="prof-roi-out" class="text-xl font-extrabold text-emerald-400 mono mt-1">11.2%</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 4: FLIPPER CRM -->
+    <div id="view-crm" class="hidden space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 class="text-lg font-bold text-white">Active Deal Pipeline</h2>
+        <span class="text-xs text-slate-400">Click "Track in CRM" on any deal card to add leads here</span>
+      </div>
+      <div id="crm-list" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+    </div>
+
+  </main>
+
+  <!-- WhatsApp Opener Modal -->
+  <div id="wa-modal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-xl max-w-lg w-full p-5 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="font-bold text-white text-sm">Instant Seller Outreach Generator</h3>
+        <button onclick="document.getElementById('wa-modal').classList.add('hidden')" class="text-slate-400 hover:text-white">✕</button>
+      </div>
+      <div class="space-y-3 text-xs">
+        <div>
+          <div class="text-emerald-400 font-semibold mb-1">Sri Lankan Singlish (High Response Rate)</div>
+          <textarea id="wa-singlish" rows="3" class="w-full bg-slate-950 border border-slate-800 rounded-lg p-2.5 text-slate-200"></textarea>
+        </div>
+        <div>
+          <div class="text-sky-400 font-semibold mb-1">Polite English Cash Buyer</div>
+          <textarea id="wa-english" rows="3" class="w-full bg-slate-950 border border-slate-800 rounded-lg p-2.5 text-slate-200"></textarea>
+        </div>
+      </div>
+      <div class="flex justify-end gap-2">
+        <a id="wa-direct-link" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold px-4 py-2 rounded-lg">Open in WhatsApp ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Expanded Multi-Platform Deep Dataset (Fallback when local, replaced automatically by web/deals.json on GitHub)
+    let DEALS = [
+      { id: "ik-901", source: "ikman.lk", title: "Suzuki Wagon R Stingray MH55S Safety 2018", price_lkr: 6450000, market_est_lkr: 7450000, snipe_score: 13.4, year: 2018, mileage_km: 54000, location: "Kandy", seller_name: "Kasun Perera", seller_phone: "94771234567", is_dealer: false, tags: "1st Owner, Sterling Maintained", url: "https://ikman.lk" },
+      { id: "ry-442", source: "Riyasewana", title: "Honda Vezel Z Grade Orange Pack RU3 2015", price_lkr: 10850000, market_est_lkr: 12400000, snipe_score: 12.5, year: 2015, mileage_km: 82000, location: "Colombo", seller_name: "Nuwan Jayasinghe", seller_phone: "94719876543", is_dealer: false, tags: "Dual Clutch Replaced, Stafford Records", url: "https://riyasewana.com" },
+      { id: "fb-771", source: "FB Marketplace", title: "Toyota Aqua G Grade Push Start 2014", price_lkr: 7250000, market_est_lkr: 8400000, snipe_score: 13.7, year: 2014, mileage_km: 96000, location: "Kurunegala", seller_name: "Chaminda Bandara", seller_phone: "94765544332", is_dealer: false, tags: "Urgent Migration Sale, New Hybrid Battery", url: "https://facebook.com/marketplace" },
+      { id: "ik-904", source: "ikman.lk", title: "Toyota Axio WxB Hybrid NKE165 2017", price_lkr: 9550000, market_est_lkr: 10800000, snipe_score: 11.6, year: 2017, mileage_km: 68000, location: "Gampaha", seller_name: "Dinesh Silva", seller_phone: "94778899001", is_dealer: false, tags: "Half Leather, Original Paint", url: "https://ikman.lk" },
+      { id: "pp-209", source: "Patpat.lk", title: "Suzuki Alto 800 LXI 2016", price_lkr: 3425000, market_est_lkr: 3950000, snipe_score: 13.3, year: 2016, mileage_km: 61000, location: "Kandy", seller_name: "Tharindu Wickramasinghe", seller_phone: "94712233445", is_dealer: false, tags: "Home Used, 2nd Owner", url: "https://patpat.lk" },
+      { id: "ry-449", source: "Riyasewana", title: "Toyota Premio G Superior NZT260 2016", price_lkr: 13100000, market_est_lkr: 14600000, snipe_score: 10.3, year: 2016, mileage_km: 74000, location: "Colombo", seller_name: "Dr. Roshan Fernando", seller_phone: "94773322110", is_dealer: false, tags: "Beige Interior, Toyota Lanka Records", url: "https://riyasewana.com" },
+      { id: "fb-782", source: "FB Marketplace", title: "Honda Fit GP5 S Grade 2014", price_lkr: 7150000, market_est_lkr: 8200000, snipe_score: 12.8, year: 2014, mileage_km: 89000, location: "Galle", seller_name: "Sahan De Silva", seller_phone: "94754433221", is_dealer: false, tags: "Paddle Shift, Quick Cash", url: "https://facebook.com/marketplace" },
+      { id: "ik-912", source: "ikman.lk", title: "Toyota Vitz Safety Edition KSP130 2018", price_lkr: 6950000, market_est_lkr: 7800000, snipe_score: 10.9, year: 2018, mileage_km: 52000, location: "Colombo", seller_name: "Malith Gunaratne", seller_phone: "94716677889", is_dealer: false, tags: "1000cc, Lady Driven", url: "https://ikman.lk" },
+      { id: "ry-455", source: "Riyasewana", title: "Toyota Raize Z Grade 2020", price_lkr: 12250000, market_est_lkr: 13800000, snipe_score: 11.2, year: 2020, mileage_km: 39000, location: "Kandy", seller_name: "Asanka Rathnayake", seller_phone: "94779988776", is_dealer: false, tags: "360 Camera, Two Tone", url: "https://riyasewana.com" },
+      { id: "ik-919", source: "ikman.lk", title: "Suzuki Wagon R FZ 2017 (Auto Yard)", price_lkr: 7350000, market_est_lkr: 7100000, snipe_score: -3.5, year: 2017, mileage_km: 67000, location: "Colombo", seller_name: "Lanka Prime Motors", seller_phone: "94770000000", is_dealer: true, tags: "MEMBER Dealer, Leasing Arranged", url: "https://ikman.lk" },
+      { id: "fb-790", source: "FB Marketplace", title: "Honda Civic Turbo FK7 2018", price_lkr: 11900000, market_est_lkr: 13500000, snipe_score: 11.9, year: 2018, mileage_km: 58000, location: "Colombo", seller_name: "Dilshan Abeysekera", seller_phone: "94774455667", is_dealer: false, tags: "Sunroof, Urgent Sale", url: "https://facebook.com/marketplace" },
+      { id: "pp-215", source: "Patpat.lk", title: "Toyota Allion 260 G Plus 2015", price_lkr: 11850000, market_est_lkr: 13200000, snipe_score: 10.2, year: 2015, mileage_km: 81000, location: "Matale", seller_name: "Pradeep Kumara", seller_phone: "94718877665", is_dealer: false, tags: "Teak Interior, Original Book", url: "https://patpat.lk" }
+    ];
+
+    let crmLeads = [DEALS[0], DEALS[1]];
+    let currentPage = 1;
+    const perPage = 6;
+
+    // Auto-load live deals.json if hosted on GitHub Pages
+    fetch('./deals.json')
+      .then(r => r.ok ? r.json() : null)
+      .then(data => {
+        if (Array.isArray(data) && data.length > 0) {
+          DEALS = data;
+          renderFeed();
+        }
+      }).catch(() => {});
+
+    function formatLKR(num) {
+      return "Rs. " + Number(num).toLocaleString("en-LK");
+    }
+
+    function getFilteredDeals() {
+      const q = document.getElementById("filter-search").value.toLowerCase().trim();
+      const src = document.getElementById("filter-source").value;
+      const dist = document.getElementById("filter-district").value;
+      const maxP = Number(document.getElementById("filter-price").value);
+      const minScore = Number(document.getElementById("filter-score").value);
+      const privateOnly = document.getElementById("filter-private").checked;
+      const excludeRisk = document.getElementById("filter-exclude-risk").checked;
+
+      return DEALS.filter(d => {
+        if (privateOnly && d.is_dealer) return false;
+        if (src !== "ALL" && d.source !== src) return false;
+        if (dist !== "ALL" && !d.location.toLowerCase().includes(dist.toLowerCase())) return false;
+        if (d.price_lkr > maxP) return false;
+        if (d.snipe_score < minScore) return false;
+        if (excludeRisk && /(open papers|accident|finance)/i.test(d.title + " " + (d.tags || ""))) return false;
+        if (q) {
+          const hay = `${d.title} ${d.location} ${d.tags || ""} ${d.source}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      }).sort((a, b) => b.snipe_score - a.snipe_score);
+    }
+
+    function renderFeed() {
+      const filtered = getFilteredDeals();
+      const totalPages = Math.max(1, Math.ceil(filtered.length / perPage));
+      if (currentPage > totalPages) currentPage = totalPages;
+      const start = (currentPage - 1) * perPage;
+      const slice = filtered.slice(start, start + perPage);
+
+      document.getElementById("visible-count").textContent = filtered.length;
+      document.getElementById("kpi-filtered").textContent = filtered.length;
+      document.getElementById("kpi-hot").textContent = filtered.filter(d => d.snipe_score >= 10).length;
+      document.getElementById("page-info").textContent = `Page ${currentPage} of ${totalPages} (${filtered.length} total matching deals)`;
+
+      const grid = document.getElementById("deals-grid");
+      grid.innerHTML = slice.map(d => {
+        const spread = d.market_est_lkr - d.price_lkr;
+        const isHot = d.snipe_score >= 10;
+        const badgeColor = d.source === "ikman.lk" ? "bg-emerald-500/15 text-emerald-300 border-emerald-500/30"
+          : d.source === "Riyasewana" ? "bg-sky-500/15 text-sky-300 border-sky-500/30"
+          : d.source === "FB Marketplace" ? "bg-indigo-500/15 text-indigo-300 border-indigo-500/30"
+          : "bg-amber-500/15 text-amber-300 border-amber-500/30";
+
+        return `
+          <div class="bg-slate-900 border ${isHot ? 'border-red-500/40' : 'border-slate-800'} rounded-xl p-4 flex flex-col justify-between hover:border-slate-600 transition">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded border ${badgeColor}">${d.source}</span>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded mono ${isHot ? 'bg-red-500/20 text-red-400 border border-red-500/40' : 'bg-slate-800 text-slate-300'}">
+                  ${d.snipe_score >= 0 ? '+' : ''}${d.snipe_score}% SNIPE
+                </span>
+              </div>
+
+              <h3 class="font-bold text-sm text-white leading-snug mb-1">${d.title}</h3>
+              <div class="text-xs text-slate-400 mb-3">${d.location} • ${d.mileage_km ? d.mileage_km.toLocaleString() + ' km' : 'Mileage N/A'} • ${d.is_dealer ? 'Dealer' : 'Private Seller'}</div>
+
+              <div class="bg-slate-950/90 border border-slate-800/90 rounded-lg p-3 mb-3 space-y-1">
+                <div class="flex justify-between text-xs">
+                  <span class="text-slate-400">Asking Price</span>
+                  <span class="font-extrabold text-white mono">${formatLKR(d.price_lkr)}</span>
+                </div>
+                <div class="flex justify-between text-xs">
+                  <span class="text-slate-400">Market Median</span>
+                  <span class="text-slate-300 mono">${formatLKR(d.market_est_lkr)}</span>
+                </div>
+                <div class="flex justify-between text-xs pt-1 border-t border-slate-800">
+                  <span class="text-slate-400">Equity Spread</span>
+                  <span class="font-bold mono ${spread >= 0 ? 'text-emerald-400' : 'text-rose-400'}">${spread >= 0 ? '+' : ''}${formatLKR(spread)}</span>
+                </div>
+              </div>
+
+              <div class="text-[11px] text-slate-400 mb-3">${d.tags || 'Verified Private Listing'}</div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1.5 pt-2 border-t border-slate-800 text-[11px] font-semibold">
+              <button onclick='openWhatsApp(${JSON.stringify(d)})' class="bg-emerald-600/20 hover:bg-emerald-600/30 text-emerald-300 border border-emerald-500/30 py-1.5 rounded-lg">WhatsApp</button>
+              <button onclick='sendToProfit(${JSON.stringify(d)})' class="bg-slate-800 hover:bg-slate-700 text-slate-200 py-1.5 rounded-lg">Calc Flip</button>
+              <button onclick='addToCRM(${JSON.stringify(d)})' class="bg-slate-800 hover:bg-slate-700 text-slate-200 py-1.5 rounded-lg">+ CRM</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function changePage(delta) {
+      currentPage = Math.max(1, currentPage + delta);
+      renderFeed();
+    }
+
+    function runDeepScanSimulation() {
+      const btn = document.getElementById("scan-btn");
+      const depth = document.getElementById("scan-depth").value;
+      btn.innerHTML = `⏳ Crawling ${depth} Pages...`;
+      setTimeout(() => {
+        const newDeal = {
+          id: "live-" + Date.now(),
+          source: "ikman.lk",
+          title: "Toyota Prius S Touring ZVW30 2013 (Just Listed)",
+          price_lkr: 8450000,
+          market_est_lkr: 9800000,
+          snipe_score: 13.8,
+          year: 2013,
+          mileage_km: 104000,
+          location: "Kandy",
+          seller_name: "Nimal Perera",
+          seller_phone: "94771122334",
+          is_dealer: false,
+          tags: "ABS & Hybrid Battery Done, Urgent Cash",
+          url: "https://ikman.lk"
+        };
+        DEALS.unshift(newDeal);
+        const totalEl = document.getElementById("kpi-total");
+        totalEl.textContent = (Number(totalEl.textContent.replace(",", "")) + depth * 45).toLocaleString();
+        btn.innerHTML = `⚡ Run Deep Scan`;
+        currentPage = 1;
+        renderFeed();
+      }, 900);
+    }
+
+    function openWhatsApp(deal) {
+      const singlish = `Hi ${deal.seller_name.split(" ")[0]}, ${deal.title} eka thama thiyenawada? Mama Kandy/Colombo walin cash buyer kenek. Ada balanna puluwanda? Last price kiyak karanna puluwanda?`;
+      const eng = `Hello ${deal.seller_name.split(" ")[0]}, is your ${deal.title} still available? I'm a ready cash buyer and can inspect the vehicle today. What is your best cash price?`;
+      document.getElementById("wa-singlish").value = singlish;
+      document.getElementById("wa-english").value = eng;
+      document.getElementById("wa-direct-link").href = `https://wa.me/${deal.seller_phone || "94770000000"}?text=${encodeURIComponent(singlish)}`;
+      document.getElementById("wa-modal").classList.remove("hidden");
+    }
+
+    function sendToProfit(deal) {
+      document.getElementById("prof-buy").value = deal.price_lkr;
+      document.getElementById("prof-sell").value = deal.market_est_lkr;
+      updateProfitCalc();
+      switchTab("profit");
+    }
+
+    function addToCRM(deal) {
+      if (!crmLeads.some(c => c.title === deal.title)) {
+        crmLeads.unshift(deal);
+      }
+      renderCRM();
+      switchTab("crm");
+    }
+
+    function renderCRM() {
+      document.getElementById("crm-list").innerHTML = crmLeads.map(c => `
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-4 space-y-2">
+          <div class="flex justify-between text-xs">
+            <span class="text-emerald-400 font-bold">${c.source}</span>
+            <span class="text-red-400 font-bold mono">+${c.snipe_score}%</span>
+          </div>
+          <div class="font-bold text-sm text-white">${c.title}</div>
+          <div class="text-xs text-slate-400">${c.location} • Ask: ${formatLKR(c.price_lkr)}</div>
+          <select class="w-full bg-slate-950 border border-slate-700 rounded px-2 py-1.5 text-xs text-white mt-2">
+            <option>Stage: New Snipe</option>
+            <option>Stage: Contacted on WhatsApp</option>
+            <option>Stage: Inspection Scheduled</option>
+            <option>Stage: Cash Offer Made</option>
+            <option>Stage: Purchased</option>
+          </select>
+        </div>
+      `).join("");
+    }
+
+    function presetSnipe(model, ask, mkt) {
+      document.getElementById("calc-model").value = model;
+      document.getElementById("calc-ask").value = ask;
+      document.getElementById("calc-mkt").value = mkt;
+      updateSnipeCalc();
+    }
+
+    function updateSnipeCalc() {
+      const ask = Number(document.getElementById("calc-ask").value) || 0;
+      const mkt = Number(document.getElementById("calc-mkt").value) || 0;
+      const spread = mkt - ask;
+      const score = mkt > 0 ? ((spread / mkt) * 100).toFixed(1) : "0.0";
+      document.getElementById("calc-score-display").textContent = `${score >= 0 ? '+' : ''}${score}%`;
+      document.getElementById("calc-spread-display").textContent = formatLKR(spread);
+      document.getElementById("calc-verdict").textContent = score >= 10
+        ? "HOT SNIPE — Immediate WhatsApp & Inspection Recommended"
+        : score > 0 ? "FAIR MARGIN — Negotiate 5% Lower Before Buying" : "OVERPRICED — Skip Unless Rare Spec";
+    }
+
+    function updateProfitCalc() {
+      const buy = Number(document.getElementById("prof-buy").value) || 0;
+      const sell = Number(document.getElementById("prof-sell").value) || 0;
+      const mech = Number(document.getElementById("prof-mech").value) || 0;
+      const prep = Number(document.getElementById("prof-prep").value) || 0;
+      const cost = buy + mech + prep;
+      const net = sell - cost;
+      const roi = cost > 0 ? ((net / cost) * 100).toFixed(1) : "0.0";
+      document.getElementById("prof-cost-out").textContent = formatLKR(cost);
+      document.getElementById("prof-net-out").textContent = formatLKR(net);
+      document.getElementById("prof-roi-out").textContent = `${roi}%`;
+    }
+
+    function switchTab(tab) {
+      ["feed", "snipe", "profit", "crm"].forEach(t => {
+        document.getElementById("view-" + t).classList.toggle("hidden", t !== tab);
+        const btn = document.getElementById("tab-" + t);
+        btn.className = t === tab
+          ? "tab-btn px-3 py-1.5 rounded-md text-xs font-semibold bg-slate-800 text-white"
+          : "tab-btn px-3 py-1.5 rounded-md text-xs font-semibold text-slate-400 hover:text-white";
+      });
+    }
+
+    renderFeed();
+    renderCRM();
+  </script>
+</body>
+</html>

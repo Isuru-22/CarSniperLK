@@ -1,0 +1,28 @@
+name: CarSniper LK Deep Scan
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+jobs:
+  snipe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install Dependencies
+        run: pip install -r requirements.txt
+      - name: Run Deep Multi-Platform Scan
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python main.py --pages 10
+      - name: Commit Updated Deals Feed
+        run: |
+          git config user.name "CarSniper Bot"
+          git config user.email "bot@carsniper.lk"
+          git add carsniper.db web/deals.json
+          git commit -m "chore: update deep scan vehicle feed" || exit 0
+          git push
