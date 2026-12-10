@@ -3906,6 +3906,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Toyota Premio G SUPERIOR 2016",
+    "price_lkr": 13600000,
+    "market_est_lkr": 14600000,
+    "snipe_score": 6.8,
+    "year": 2016,
+    "mileage_km": 60000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-10 15:16:19"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Toyota Raize 1.2L H Modellista 2026",
     "price_lkr": 14790000,
     "market_est_lkr": 15869999,
@@ -3982,21 +3998,5 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-09 09:31:32"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Toyota Aqua G Grade 2014",
-    "price_lkr": 7875000,
-    "market_est_lkr": 8400000,
-    "snipe_score": 6.2,
-    "year": 2014,
-    "mileage_km": 130000,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-09 05:18:54"
   }
 ]
