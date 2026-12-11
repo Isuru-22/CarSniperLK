@@ -1889,6 +1889,22 @@
   },
   {
     "source": "ikman.lk",
+    "external_id": "32",
+    "title": "Toyota Raize Hybrid 2025",
+    "price_lkr": 12750000,
+    "market_est_lkr": 15869999,
+    "snipe_score": 19.7,
+    "year": 2025,
+    "mileage_km": 2700,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk/en/ad/toyota-raize-hybrid-2025-for-sale-gampaha-32",
+    "image_url": "",
+    "created_at": "2026-12-11 22:56:26"
+  },
+  {
+    "source": "ikman.lk",
     "external_id": "https://ikman.lk",
     "title": "Suzuki Wagon R FZ 2015",
     "price_lkr": 5700000,
@@ -3982,21 +3998,5 @@
     "url": "https://ikman.lk/en/ad/toyota-allion-g-2016-for-sale-colombo-27",
     "image_url": "",
     "created_at": "2026-12-08 17:48:50"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "trincomalee",
-    "title": "Honda Vezel RS Sensing 2017",
-    "price_lkr": 11000000,
-    "market_est_lkr": 12400000,
-    "snipe_score": 11.3,
-    "year": 2017,
-    "mileage_km": 141000,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk/en/ad/honda-vezel-rs-sensing-2017-for-sale-trincomalee",
-    "image_url": "",
-    "created_at": "2026-12-07 16:54:56"
   }
 ]
