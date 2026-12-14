@@ -2194,6 +2194,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Maruti Suzuki Alto VXi 1.1 2003",
+    "price_lkr": 2550000,
+    "market_est_lkr": 3239000,
+    "snipe_score": 21.3,
+    "year": 2003,
+    "mileage_km": 168000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-14 09:57:18"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Maruti Suzuki Alto LXi 2005",
     "price_lkr": 2550000,
     "market_est_lkr": 3239000,
@@ -3982,21 +3998,5 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-08 17:48:50"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Toyota Raize Z GRADE HYBRID 2025",
-    "price_lkr": 13500000,
-    "market_est_lkr": 15869999,
-    "snipe_score": 14.9,
-    "year": 2025,
-    "mileage_km": 2500,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-07 11:21:46"
   }
 ]
