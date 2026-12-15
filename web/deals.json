@@ -1090,6 +1090,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Honda Fit 2007",
+    "price_lkr": 4750000,
+    "market_est_lkr": 6724000,
+    "snipe_score": 29.4,
+    "year": 2007,
+    "mileage_km": 208000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-15 21:39:57"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Toyota Raize X GRADE PETROL 2025",
     "price_lkr": 11200000,
     "market_est_lkr": 15869999,
@@ -2562,6 +2578,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Toyota Raize Z GRADE 2026",
+    "price_lkr": 12490000,
+    "market_est_lkr": 15869999,
+    "snipe_score": 21.3,
+    "year": 2026,
+    "mileage_km": null,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-15 21:39:57"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Maruti Suzuki Alto VXi 1.1 2003",
     "price_lkr": 2550000,
     "market_est_lkr": 3239000,
@@ -3966,37 +3998,5 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-10 11:30:39"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "2",
-    "title": "Toyota Raize Z Grade- Hybrid 2WD 2025",
-    "price_lkr": 13300000,
-    "market_est_lkr": 15869999,
-    "snipe_score": 16.2,
-    "year": 2025,
-    "mileage_km": 1000,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk/en/ad/toyota-raize-z-grade-hybrid-2wd-2025-for-sale-gampaha-2",
-    "image_url": "",
-    "created_at": "2026-12-09 21:33:37"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Toyota Raize Z HYBRID BSM B/NEW 2026",
-    "price_lkr": 13295000,
-    "market_est_lkr": 15869999,
-    "snipe_score": 16.2,
-    "year": 2026,
-    "mileage_km": null,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-07 11:21:46"
   }
 ]
