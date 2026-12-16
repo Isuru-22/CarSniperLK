@@ -2306,6 +2306,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Toyota Raize G 2025",
+    "price_lkr": 12250000,
+    "market_est_lkr": 15869999,
+    "snipe_score": 22.8,
+    "year": 2025,
+    "mileage_km": 22000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-16 06:04:01"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Toyota Raize Z 1L Turbo 4WAY CAM 2025",
     "price_lkr": 12250000,
     "market_est_lkr": 15869999,
@@ -3982,21 +3998,5 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-13 05:35:25"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Toyota Axio Luxel 2009",
-    "price_lkr": 7395000,
-    "market_est_lkr": 8856000,
-    "snipe_score": 16.5,
-    "year": 2009,
-    "mileage_km": 198000,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-10 19:57:43"
   }
 ]
