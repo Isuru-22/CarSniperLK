@@ -434,6 +434,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Toyota Raize Z Petrol 2020",
+    "price_lkr": 9975000,
+    "market_est_lkr": 15869999,
+    "snipe_score": 37.1,
+    "year": 2020,
+    "mileage_km": 72000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-17 20:25:55"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Toyota Premio G Superior 2014",
     "price_lkr": 9200000,
     "market_est_lkr": 14600000,
@@ -3982,21 +3998,5 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-15 12:17:46"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Suzuki Wagon R FZ 2015",
-    "price_lkr": 5800000,
-    "market_est_lkr": 7100000,
-    "snipe_score": 18.3,
-    "year": 2015,
-    "mileage_km": 120000,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-07 17:55:32"
   }
 ]
