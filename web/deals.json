@@ -2359,6 +2359,22 @@
     "market_est_lkr": 3950000,
     "snipe_score": 24.3,
     "year": 2015,
+    "mileage_km": 82000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-17 13:29:05"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
+    "title": "Suzuki Alto LXi 2015",
+    "price_lkr": 2990000,
+    "market_est_lkr": 3950000,
+    "snipe_score": 24.3,
+    "year": 2015,
     "mileage_km": 63500,
     "location": "Sri Lanka",
     "seller_name": "Private",
@@ -3982,21 +3998,5 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-11 11:05:09"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Toyota Premio 2010",
-    "price_lkr": 9800000,
-    "market_est_lkr": 11972000,
-    "snipe_score": 18.1,
-    "year": 2010,
-    "mileage_km": 220000,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-11 09:22:18"
   }
 ]
