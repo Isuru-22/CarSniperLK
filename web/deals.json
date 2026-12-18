@@ -1378,6 +1378,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Toyota Raize G 2025",
+    "price_lkr": 11200000,
+    "market_est_lkr": 15869999,
+    "snipe_score": 29.4,
+    "year": 2025,
+    "mileage_km": 15000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-18 08:39:12"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Honda Fit 2007",
     "price_lkr": 4750000,
     "market_est_lkr": 6724000,
@@ -2818,6 +2834,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Honda Vezel Orange Pack 2015",
+    "price_lkr": 9575000,
+    "market_est_lkr": 12400000,
+    "snipe_score": 22.8,
+    "year": 2015,
+    "mileage_km": 150000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-18 08:39:11"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Toyota Raize G Limited 2025",
     "price_lkr": 12250000,
     "market_est_lkr": 15869999,
@@ -3966,37 +3998,5 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-11 11:05:09"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Toyota Raize Z Turbo 2026",
-    "price_lkr": 12850000,
-    "market_est_lkr": 15869999,
-    "snipe_score": 19.0,
-    "year": 2026,
-    "mileage_km": null,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-08 08:27:27"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Toyota Axio 2016",
-    "price_lkr": 8750000,
-    "market_est_lkr": 10800000,
-    "snipe_score": 19.0,
-    "year": 2016,
-    "mileage_km": 145000,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-07 12:29:53"
   }
 ]
