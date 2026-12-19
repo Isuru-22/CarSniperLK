@@ -1346,6 +1346,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Toyota Raize Z Grade Japan 2025",
+    "price_lkr": 11000000,
+    "market_est_lkr": 15869999,
+    "snipe_score": 30.7,
+    "year": 2025,
+    "mileage_km": 10000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-19 10:26:58"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Toyota Allion 2007",
     "price_lkr": 7500000,
     "market_est_lkr": 10824000,
@@ -3858,6 +3874,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Toyota Raize Z Hybrid 2027",
+    "price_lkr": 12650000,
+    "market_est_lkr": 15869999,
+    "snipe_score": 20.3,
+    "year": 2027,
+    "mileage_km": null,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-19 10:26:58"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Toyota Raize z hybrid bodykit 2025",
     "price_lkr": 12650000,
     "market_est_lkr": 15869999,
@@ -3966,37 +3998,5 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-12 11:57:29"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Toyota Raize Z HYBRID BODYKITS 2025",
-    "price_lkr": 12675000,
-    "market_est_lkr": 15869999,
-    "snipe_score": 20.1,
-    "year": 2025,
-    "mileage_km": 1800,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-11 09:22:18"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "3",
-    "title": "Toyota Raize A202A \u00e2\u0080\u0093 Z 2025",
-    "price_lkr": 12700000,
-    "market_est_lkr": 15869999,
-    "snipe_score": 20.0,
-    "year": 2025,
-    "mileage_km": 5000,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk/en/ad/toyota-raize-a202a-z-2025-for-sale-colombo-3",
-    "image_url": "",
-    "created_at": "2026-12-12 10:53:24"
   }
 ]
