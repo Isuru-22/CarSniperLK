@@ -2,6 +2,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Toyota Raize Hybrid 1200cc BSM 2026",
+    "price_lkr": 1370000,
+    "market_est_lkr": 15869999,
+    "snipe_score": 91.4,
+    "year": 2026,
+    "mileage_km": null,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-20 04:07:19"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Honda Civic 1985",
     "price_lkr": 1200000,
     "market_est_lkr": 13500000,
@@ -94,6 +110,22 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-07 11:21:46"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
+    "title": "Toyota Corona PREMIO CT210 2CTURBO 1997",
+    "price_lkr": 3475000,
+    "market_est_lkr": 11972000,
+    "snipe_score": 71.0,
+    "year": 1997,
+    "mileage_km": 214000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-20 04:07:19"
   },
   {
     "source": "ikman.lk",
@@ -1614,6 +1646,22 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-08 17:48:50"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
+    "title": "Honda Vezel Z Grade 2014",
+    "price_lkr": 8800000,
+    "market_est_lkr": 12400000,
+    "snipe_score": 29.0,
+    "year": 2014,
+    "mileage_km": 148000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-20 04:07:19"
   },
   {
     "source": "ikman.lk",
@@ -3950,53 +3998,5 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-11 03:09:06"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Toyota Raize Z Hybrid 2027",
-    "price_lkr": 12650000,
-    "market_est_lkr": 15869999,
-    "snipe_score": 20.3,
-    "year": 2027,
-    "mileage_km": null,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-19 10:26:58"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Toyota Raize z hybrid bodykit 2025",
-    "price_lkr": 12650000,
-    "market_est_lkr": 15869999,
-    "snipe_score": 20.3,
-    "year": 2025,
-    "mileage_km": 1900,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-15 15:59:44"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Toyota Raize TURBO BSM 4WAY 2026",
-    "price_lkr": 12650000,
-    "market_est_lkr": 15869999,
-    "snipe_score": 20.3,
-    "year": 2026,
-    "mileage_km": null,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-12 11:57:29"
   }
 ]
