@@ -1602,6 +1602,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Toyota Raize Z BODYKIT 4WAY CAM 2022",
+    "price_lkr": 11090000,
+    "market_est_lkr": 15869999,
+    "snipe_score": 30.1,
+    "year": 2022,
+    "mileage_km": 52000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-21 09:29:05"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Toyota Raize z grade 2025",
     "price_lkr": 11100000,
     "market_est_lkr": 15869999,
@@ -3982,21 +3998,5 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-11 16:23:46"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Suzuki Wagon R Stingray 2015",
-    "price_lkr": 5875000,
-    "market_est_lkr": 7450000,
-    "snipe_score": 21.1,
-    "year": 2015,
-    "mileage_km": 93000,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-07 11:21:46"
   }
 ]
