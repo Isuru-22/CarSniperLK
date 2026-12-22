@@ -210,6 +210,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Toyota Prius 2010",
+    "price_lkr": 4600000,
+    "market_est_lkr": 9430000,
+    "snipe_score": 51.2,
+    "year": 2010,
+    "mileage_km": 267100,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-22 03:39:16"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Toyota Premio G grade 2006",
     "price_lkr": 5975000,
     "market_est_lkr": 11972000,
@@ -3074,6 +3090,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Suzuki Wagon R Stingray 2015",
+    "price_lkr": 5650000,
+    "market_est_lkr": 7450000,
+    "snipe_score": 24.2,
+    "year": 2015,
+    "mileage_km": 182000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-22 03:39:16"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Suzuki Wagon R Stingray 2014",
     "price_lkr": 5650000,
     "market_est_lkr": 7450000,
@@ -3966,37 +3998,5 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-14 09:57:18"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Maruti Suzuki Alto LXi 2005",
-    "price_lkr": 2550000,
-    "market_est_lkr": 3239000,
-    "snipe_score": 21.3,
-    "year": 2005,
-    "mileage_km": 150000,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-13 05:35:25"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Toyota Raize Hybrid 2025",
-    "price_lkr": 12490000,
-    "market_est_lkr": 15869999,
-    "snipe_score": 21.3,
-    "year": 2025,
-    "mileage_km": 2700,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-07 11:21:46"
   }
 ]
