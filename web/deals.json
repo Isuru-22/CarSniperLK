@@ -2817,6 +2817,22 @@
   },
   {
     "source": "ikman.lk",
+    "external_id": "3",
+    "title": "Toyota Raize A202A \u00e2\u0080\u0093 Z 2025",
+    "price_lkr": 11800000,
+    "market_est_lkr": 15869999,
+    "snipe_score": 25.6,
+    "year": 2025,
+    "mileage_km": 5000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk/en/ad/toyota-raize-a202a-z-2025-for-sale-colombo-3",
+    "image_url": "",
+    "created_at": "2026-12-22 16:37:47"
+  },
+  {
+    "source": "ikman.lk",
     "external_id": "https://ikman.lk",
     "title": "Toyota Raize Z 1200C Full Petrol 2024",
     "price_lkr": 11800000,
@@ -3982,21 +3998,5 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-07 11:21:46"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Suzuki Wagon R Stingray 2015",
-    "price_lkr": 5850000,
-    "market_est_lkr": 7450000,
-    "snipe_score": 21.5,
-    "year": 2015,
-    "mileage_km": 116000,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-22 08:44:24"
   }
 ]
