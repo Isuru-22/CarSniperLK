@@ -1506,6 +1506,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Honda Vezel Z Grade 2015",
+    "price_lkr": 8350000,
+    "market_est_lkr": 12400000,
+    "snipe_score": 32.7,
+    "year": 2015,
+    "mileage_km": 140000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-28 15:38:40"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Toyota Raize 2WD 2020",
     "price_lkr": 10675000,
     "market_est_lkr": 15869999,
@@ -3982,21 +3998,5 @@
     "url": "https://ikman.lk/en/ad/toyota-premio-g-superior-beige-int-2009-for-sale-colombo-1",
     "image_url": "",
     "created_at": "2026-12-07 16:54:56"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Toyota Raize A202A \u00e2\u0080\u0093 Z 2025",
-    "price_lkr": 11900000,
-    "market_est_lkr": 15869999,
-    "snipe_score": 25.0,
-    "year": 2025,
-    "mileage_km": 5000,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-28 08:23:02"
   }
 ]
