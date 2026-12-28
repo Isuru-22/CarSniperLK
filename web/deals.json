@@ -434,6 +434,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Toyota Vitz U GRAD AUTO 2001",
+    "price_lkr": 3775000,
+    "market_est_lkr": 6396000,
+    "snipe_score": 41.0,
+    "year": 2001,
+    "mileage_km": 186000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-28 03:45:22"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Toyota Allion 2002",
     "price_lkr": 6390000,
     "market_est_lkr": 10824000,
@@ -3982,21 +3998,5 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-08 05:52:53"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Honda Vezel RU3 X Grade 2014",
-    "price_lkr": 9345000,
-    "market_est_lkr": 12400000,
-    "snipe_score": 24.6,
-    "year": 2014,
-    "mileage_km": 138777,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-17 10:30:59"
   }
 ]
