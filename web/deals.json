@@ -2690,6 +2690,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Toyota Raize Z GRADE FULL OPTION 2022",
+    "price_lkr": 11290000,
+    "market_est_lkr": 15869999,
+    "snipe_score": 28.9,
+    "year": 2022,
+    "mileage_km": 50000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-29 15:14:52"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Toyota Allion 240 2007",
     "price_lkr": 7695000,
     "market_est_lkr": 10824000,
@@ -3982,21 +3998,5 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-28 10:43:00"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "3",
-    "title": "Toyota Raize A202A \u00e2\u0080\u0093 Z 2025",
-    "price_lkr": 11800000,
-    "market_est_lkr": 15869999,
-    "snipe_score": 25.6,
-    "year": 2025,
-    "mileage_km": 5000,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk/en/ad/toyota-raize-a202a-z-2025-for-sale-colombo-3",
-    "image_url": "",
-    "created_at": "2026-12-22 16:37:47"
   }
 ]
