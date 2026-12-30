@@ -3111,6 +3111,22 @@
     "market_est_lkr": 12400000,
     "snipe_score": 27.8,
     "year": 2014,
+    "mileage_km": 103000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-30 20:31:36"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
+    "title": "Honda Vezel Z Orange pkg 2014",
+    "price_lkr": 8950000,
+    "market_est_lkr": 12400000,
+    "snipe_score": 27.8,
+    "year": 2014,
     "mileage_km": 104000,
     "location": "Sri Lanka",
     "seller_name": "Private",
@@ -3982,21 +3998,5 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-11 03:09:06"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Toyota Raize Z Grade 2023",
-    "price_lkr": 11750000,
-    "market_est_lkr": 15869999,
-    "snipe_score": 26.0,
-    "year": 2023,
-    "mileage_km": 29000,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-08 16:38:05"
   }
 ]
