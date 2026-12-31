@@ -130,6 +130,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Honda Vezel Z Play - Moonroof 2026",
+    "price_lkr": 2000000,
+    "market_est_lkr": 14259999,
+    "snipe_score": 86.0,
+    "year": 2026,
+    "mileage_km": null,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2026-12-31 08:48:18"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Honda Civic 1992",
     "price_lkr": 2750000,
     "market_est_lkr": 11070000,
@@ -3982,21 +3998,5 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-11 16:23:46"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Toyota Allion 240 G grade 2006",
-    "price_lkr": 7995000,
-    "market_est_lkr": 10824000,
-    "snipe_score": 26.1,
-    "year": 2006,
-    "mileage_km": 200000,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-11 09:22:18"
   }
 ]
