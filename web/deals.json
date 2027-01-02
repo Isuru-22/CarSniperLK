@@ -386,6 +386,22 @@
   {
     "source": "ikman.lk",
     "external_id": "https://ikman.lk",
+    "title": "Toyota Premio 240 2004",
+    "price_lkr": 5875000,
+    "market_est_lkr": 11972000,
+    "snipe_score": 50.9,
+    "year": 2004,
+    "mileage_km": 165000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2027-01-02 11:57:01"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
     "title": "Toyota Premio 240 2005",
     "price_lkr": 5895000,
     "market_est_lkr": 11972000,
@@ -750,6 +766,22 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-27 19:12:47"
+  },
+  {
+    "source": "ikman.lk",
+    "external_id": "https://ikman.lk",
+    "title": "Honda Civic FD3 Hybrid 2008",
+    "price_lkr": 6790000,
+    "market_est_lkr": 11070000,
+    "snipe_score": 38.7,
+    "year": 2008,
+    "mileage_km": 145000,
+    "location": "Sri Lanka",
+    "seller_name": "Private",
+    "is_dealer": 0,
+    "url": "https://ikman.lk",
+    "image_url": "",
+    "created_at": "2027-01-02 11:57:01"
   },
   {
     "source": "ikman.lk",
@@ -3966,37 +3998,5 @@
     "url": "https://ikman.lk",
     "image_url": "",
     "created_at": "2026-12-30 04:44:48"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Toyota Raize G Grade Japan 2026",
-    "price_lkr": 11650000,
-    "market_est_lkr": 15869999,
-    "snipe_score": 26.6,
-    "year": 2026,
-    "mileage_km": null,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-29 10:16:52"
-  },
-  {
-    "source": "ikman.lk",
-    "external_id": "https://ikman.lk",
-    "title": "Toyota Raize Z Grade 2025",
-    "price_lkr": 11650000,
-    "market_est_lkr": 15869999,
-    "snipe_score": 26.6,
-    "year": 2025,
-    "mileage_km": 17500,
-    "location": "Sri Lanka",
-    "seller_name": "Private",
-    "is_dealer": 0,
-    "url": "https://ikman.lk",
-    "image_url": "",
-    "created_at": "2026-12-21 21:06:58"
   }
 ]
